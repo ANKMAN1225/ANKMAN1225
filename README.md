@@ -1,7 +1,6 @@
-# Hi, I'm ANK1225
+# Hi, I'm Ankith
 
-**Data Scientist · AI Engineer** based in Bengaluru, India.
-
+**Data Scientist · AI Engineer** 
 I build practical machine-learning systems, with interests in deep learning, federated and multimodal learning, natural language processing, and LLM-powered tools.
 
 ### Core stack
